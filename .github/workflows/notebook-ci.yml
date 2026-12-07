@@ -31,12 +31,14 @@ jobs:
         run: |
           python -m pip install -r requirements-ci.in -c constraints-ci.txt
           python -m pip check
-      - name: Lint the CI helper
-        run: python -m ruff check scripts/check_repo.py
+      - name: Lint the CI helpers
+        run: python -m ruff check scripts
       - name: Validate Compose configuration
         run: docker compose config --quiet
       - name: Validate notebooks and README links and run a Jupyter kernel
         run: python scripts/check_repo.py
+      - name: Run the Chapter 13 activation functions lesson
+        run: python scripts/check_chapter_13.py
       - name: Report undefined names in changed notebooks
         if: github.event_name == 'pull_request'
         continue-on-error: true

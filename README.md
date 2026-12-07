@@ -390,8 +390,8 @@ the login token.
 ### Contributor checks
 
 GitHub Actions checks notebook formats, repository and Colab paths in README
-files, and the Docker Compose configuration. It also runs a small calculation
-and plot in a fresh Jupyter kernel.
+files, and the Docker Compose configuration. It also tests a fresh Jupyter
+kernel and runs the Chapter 13 activation functions lesson.
 
 Run the same checks from the repository root with Python 3.12 and Docker Compose.
 
@@ -403,6 +403,7 @@ python -m pip check
 python -m ruff check scripts/check_repo.py
 docker compose config --quiet
 python scripts/check_repo.py
+python scripts/check_chapter_13.py
 ```
 
 The CI constraints target Linux with Python 3.12. After changing the
