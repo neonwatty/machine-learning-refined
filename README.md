@@ -358,6 +358,8 @@ Run jupyter via the command below
 
 `jupyter notebook --port=8888 --ip=127.0.0.1`
 
+If your shell is already running as root, add `--allow-root` to that command.
+
 Open the local URL printed by Jupyter in your browser. The URL includes
 the login token.
 
@@ -378,6 +380,8 @@ Then install Python requirements
 Run jupyter via the command below
 
 `jupyter notebook --port=8888 --ip=127.0.0.1`
+
+If your shell is already running as root, add `--allow-root` to that command.
 
 Open the local URL printed by Jupyter in your browser. The URL includes
 the login token.
