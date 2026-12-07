@@ -1,0 +1,43 @@
+name: Docker smoke test
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - .dockerignore
+      - Dockerfile
+      - docker-compose.yml
+      - requirements.txt
+      - constraints-ci.txt
+      - scripts/check_docker.py
+      - .github/workflows/docker-smoke.yml
+  push:
+    branches: [main]
+    paths:
+      - .dockerignore
+      - Dockerfile
+      - docker-compose.yml
+      - requirements.txt
+      - constraints-ci.txt
+      - scripts/check_docker.py
+      - .github/workflows/docker-smoke.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  docker:
+    name: Docker notebook smoke test
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Build the image and verify Jupyter authentication
+        run: python3 scripts/check_docker.py
