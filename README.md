@@ -332,14 +332,15 @@ After cloning this repository and entering the directory we recommend one of thr
 
 #### Docker method
 
-After installing [docker and docker-compose on your machine](https://docs.docker.com/compose/install/)  
-traverse to this repo at your terminal and type
+Install [Docker and Docker Compose](https://docs.docker.com/compose/install/),
+then run this command from the repository root.
 
-`docker-compose up -d`
+`docker compose up --build -d`
 
-When running this command the first time an associated docker image is pulled from DockerHub.
+Compose builds a Python 3.12 image from the repository's Dockerfile and mounts
+your checkout so you can edit notebooks locally.
 
-Run `docker-compose logs mlr2` to find the Jupyter login URL and token.
+Run `docker compose logs mlr2` to find the Jupyter login URL and token.
 Open `http://127.0.0.1:8888` and enter the token when prompted.
 
 #### Anaconda method

@@ -1,23 +1,12 @@
-FROM ubuntu:20.04
+FROM python:3.12-slim-bookworm@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64
 
-RUN apt-get update
-RUN apt-get install -y apt-utils
-RUN apt-get update
-RUN apt-get install -y python3.8
-RUN apt-get update
-RUN apt-get install -y python3-pip
-RUN apt-get update
-RUN apt-get install -y python3.8-dev 
-RUN apt-get install python-is-python3
-RUN apt-get update
-RUN apt-get install -y default-libmysqlclient-dev build-essential
-RUN apt-get update
-RUN DEBIAN_FRONTEND=noninteractive apt-get install -y libfreetype-dev libfreetype6 libfreetype6-dev 
-RUN apt-get update
-RUN DEBIAN_FRONTEND=noninteractive apt-get install -y ffmpeg
-RUN apt-get update
-RUN apt-get update
-RUN DEBIAN_FRONTEND=noninteractive apt-get install -y pkg-config
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends ffmpeg \
+    && rm -rf /var/lib/apt/lists/*
 
-COPY requirements.txt /tmp
-RUN pip3 install -r /tmp/requirements.txt
+WORKDIR /usr/src/mlr2
+COPY requirements.txt constraints-ci.txt /tmp/mlr-dependencies/
+RUN python -m pip install --no-cache-dir \
+    -r /tmp/mlr-dependencies/requirements.txt \
+    -c /tmp/mlr-dependencies/constraints-ci.txt \
+    && python -m pip check
