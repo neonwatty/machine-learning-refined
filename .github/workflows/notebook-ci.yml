@@ -1,0 +1,48 @@
+name: Notebook CI
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  notebooks:
+    name: Notebook checks
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - name: Install and check dependencies
+        run: |
+          python -m pip install -r requirements-ci.in -c constraints-ci.txt
+          python -m pip check
+      - name: Lint the CI helper
+        run: python -m ruff check scripts/check_repo.py
+      - name: Validate Compose configuration
+        run: docker compose config --quiet
+      - name: Validate notebooks and README links and run a Jupyter kernel
+        run: python scripts/check_repo.py
+      - name: Report undefined names in changed notebooks
+        if: github.event_name == 'pull_request'
+        continue-on-error: true
+        shell: bash
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          git diff --name-only --diff-filter=ACMR -z "$BASE_SHA" HEAD -- '*.ipynb' \
+            | xargs -0 -r python -m ruff check --select F821 --

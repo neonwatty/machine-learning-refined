@@ -82,7 +82,7 @@ While these allow for interesting and unique interactivity, the final draft sign
 <p align="center"><img src="https://github.com/neonwatty/machine-learning-refined-readme-gifs/raw/main//gifs/ipynb.gif" width="60%" height="auto"></p>
 <br>
 
-### Chapter 1. Introduction to Machine Learning ([Download Chapter PDF 📄](https://github.com/neonwatty/machine-learning-refined/tree/main/chapter_pdfs/2nd_ed))
+### Chapter 1. Introduction to Machine Learning ([Download Chapter PDF 📄](chapter_pdfs))
 
 1.1 Introduction<br>
 1.2 Distinguishing Cats from Dogs: a Machine Learning Approach<br>
@@ -90,7 +90,7 @@ While these allow for interesting and unique interactivity, the final draft sign
 1.4 Mathematical Optimization<br>
 1.5 Conclusion<br>
 
-### Chapter 2. Zero-Order Optimization Techniques ([Download Chapter PDF 📄](https://github.com/neonwatty/machine-learning-refined/tree/main/chapter_pdfs/2nd_ed))
+### Chapter 2. Zero-Order Optimization Techniques ([Download Chapter PDF 📄](chapter_pdfs))
 
 [2.1 Introduction](https://colab.research.google.com/github/neonwatty/machine-learning-refined/blob/main/notes/2_Zero_order_methods/2_1_Introduction.ipynb) [![2.1](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neonwatty/machine-learning-refined/blob/main/notes/2_Zero_order_methods/2_1_Introduction.ipynb) \
 [2.2 The Zero-Order Optimality Condition](https://colab.research.google.com/github/neonwatty/machine-learning-refined/blob/main/notes/2_Zero_order_methods/2_2_Zero.ipynb) [![2.2](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neonwatty/machine-learning-refined/blob/main/notes/2_Zero_order_methods/2_2_Zero.ipynb) \
@@ -101,18 +101,18 @@ While these allow for interesting and unique interactivity, the final draft sign
 2.7 Conclusion<br>
 2.8 Exercises<br>
 
-### Chapter 3. First-Order Optimization Techniques ([Download Chapter PDF 📄](https://github.com/neonwatty/machine-learning-refined/tree/main/chapter_pdfs/2nd_ed))
+### Chapter 3. First-Order Optimization Techniques ([Download Chapter PDF 📄](chapter_pdfs))
 
 [3.1 Introduction](https://colab.research.google.com/github/neonwatty/machine-learning-refined/blob/main/notes/3_First_order_methods/3_1_Introduction.ipynb) [![3.1](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neonwatty/machine-learning-refined/blob/main/notes/3_First_order_methods/3_1_Introduction.ipynb) \
 [3.2 The First-Order Optimality Condition](https://colab.research.google.com/github/neonwatty/machine-learning-refined/blob/main/notes/3_First_order_methods/3_2_First.ipynb) [![3.2](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neonwatty/machine-learning-refined/blob/main/notes/3_First_order_methods/3_2_First.ipynb) \
-[3.3 The Geometry of First-Order Taylor Series](https://colab.research.google.com/github/neonwatty/machine-learning-refined/blob/main/notes/3_First_order_methods/3_4_Geometry.ipynb) [![3.3](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neonwatty/machine-learning-refined/blob/main/notes/3_First_order_methods/3_4_Geometry.ipynb) \
+[3.3 The Geometry of First-Order Taylor Series](https://colab.research.google.com/github/neonwatty/machine-learning-refined/blob/main/notes/3_First_order_methods/3_3_Geometry.ipynb) [![3.3](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neonwatty/machine-learning-refined/blob/main/notes/3_First_order_methods/3_3_Geometry.ipynb) \
 3.4 Computing Gradients Efficiently  
 [3.5 Gradient Descent](https://colab.research.google.com/github/neonwatty/machine-learning-refined/blob/main/notes/3_First_order_methods/3_5_Descent.ipynb) [![3.5](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neonwatty/machine-learning-refined/blob/main/notes/3_First_order_methods/3_5_Descent.ipynb) \
 [3.6 Two Natural Weaknesses of Gradient Descent](https://colab.research.google.com/github/neonwatty/machine-learning-refined/blob/main/notes/3_First_order_methods/3_6_Problems.ipynb) [![3.6](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neonwatty/machine-learning-refined/blob/main/notes/3_First_order_methods/3_6_Problems.ipynb) \
 3.7 Conclusion<br>
 3.8 Exercises<br>
 
-### Chapter 4. Second-Order Optimization Techniques ([Download Chapter PDF 📄](https://github.com/neonwatty/machine-learning-refined/tree/main/chapter_pdfs/2nd_ed))
+### Chapter 4. Second-Order Optimization Techniques ([Download Chapter PDF 📄](chapter_pdfs))
 
 [4.1 The Second-Order Optimality Condition](https://colab.research.google.com/github/neonwatty/machine-learning-refined/blob/main/notes/4_Second_order_methods/4_1_Second.ipynb) [![4.1](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neonwatty/machine-learning-refined/blob/main/notes/4_Second_order_methods/4_1_Second.ipynb) \
 [4.2 The Geometry of Second-Order Taylor Series](https://colab.research.google.com/github/neonwatty/machine-learning-refined/blob/main/notes/4_Second_order_methods/4_2_Quadratic.ipynb) [![4.2](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neonwatty/machine-learning-refined/blob/main/notes/4_Second_order_methods/4_2_Quadratic.ipynb) \
@@ -121,7 +121,7 @@ While these allow for interesting and unique interactivity, the final draft sign
 4.5 Conclusion<br>
 4.6 Exercises<br>
 
-### Chapter 5. Linear Regression ([Download Chapter PDF 📄](https://github.com/neonwatty/machine-learning-refined/tree/main/chapter_pdfs/2nd_ed))
+### Chapter 5. Linear Regression ([Download Chapter PDF 📄](chapter_pdfs))
 
 5.1 Introduction<br>
 [5.2 Least Squares Linear Regression](https://colab.research.google.com/github/neonwatty/machine-learning-refined/blob/main/notes/5_Linear_regression/5_2_Least.ipynb) [![5.2](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neonwatty/machine-learning-refined/blob/main/notes/5_Linear_regression/5_2_Least.ipynb) \
@@ -133,7 +133,7 @@ While these allow for interesting and unique interactivity, the final draft sign
 5.8 Exercises<br>
 [5.9 Endnotes: Probabilistic interpretation of linear regression](https://colab.research.google.com/github/neonwatty/machine-learning-refined/blob/main/notes/5_Linear_regression/5_7_Probabilistic.ipynb) [![5.9](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neonwatty/machine-learning-refined/blob/main/notes/5_Linear_regression/5_7_Probabilistic.ipynb) \
 
-### Chapter 6. Linear Two-Class Classification ([Download Chapter PDF 📄](https://github.com/neonwatty/machine-learning-refined/tree/main/chapter_pdfs/2nd_ed))
+### Chapter 6. Linear Two-Class Classification ([Download Chapter PDF 📄](chapter_pdfs))
 
 6.1 Introduction<br>
 [6.2 Logistic Regression and the Cross Entropy Cost](https://colab.research.google.com/github/neonwatty/machine-learning-refined/blob/main/notes/6_Linear_twoclass_classification/6_2_Cross_entropy.ipynb) [![6.2](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neonwatty/machine-learning-refined/blob/main/notes/6_Linear_twoclass_classification/6_2_Cross_entropy.ipynb) \
@@ -147,7 +147,7 @@ While these allow for interesting and unique interactivity, the final draft sign
 6.10 Conclusion<br>
 6.11 Exercises<br>
 
-### Chapter 7. Linear Multi-Class Classification ([Download Chapter PDF 📄](https://github.com/neonwatty/machine-learning-refined/tree/main/chapter_pdfs/2nd_ed))
+### Chapter 7. Linear Multi-Class Classification ([Download Chapter PDF 📄](chapter_pdfs))
 
 7.1 Introduction<br>
 [7.2 One-versus-All Multi-Class Classification](https://colab.research.google.com/github/neonwatty/machine-learning-refined/blob/main/notes/7_Linear_multiclass_classification/7_2_OvA.ipynb) [![7.2](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neonwatty/machine-learning-refined/blob/main/notes/7_Linear_multiclass_classification/7_2_OvA.ipynb)\
@@ -160,7 +160,7 @@ While these allow for interesting and unique interactivity, the final draft sign
 7.9 Conclusion<br>
 7.10 Exercises<br>
 
-### Chapter 8. Linear Unsupervised Learning ([Download Chapter PDF 📄](https://github.com/neonwatty/machine-learning-refined/tree/main/chapter_pdfs/2nd_ed))
+### Chapter 8. Linear Unsupervised Learning ([Download Chapter PDF 📄](chapter_pdfs))
 
 8.1 Introduction<br>
 [8.2 Fixed Spanning Sets, Orthonormality, and Projections](https://colab.research.google.com/github/neonwatty/machine-learning-refined/blob/main/notes/8_Linear_unsupervised_learning/8_2_Spanning.ipynb) [![8.2](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neonwatty/machine-learning-refined/blob/main/notes/8_Linear_unsupervised_learning/8_2_Spanning.ipynb) \
@@ -172,7 +172,7 @@ While these allow for interesting and unique interactivity, the final draft sign
 8.8 Exercises<br>
 8.9 Endnotes<br>
 
-### Chapter 9. Feature Engineering and Selection ([Download Chapter PDF 📄](https://github.com/neonwatty/machine-learning-refined/tree/main/chapter_pdfs/2nd_ed))
+### Chapter 9. Feature Engineering and Selection ([Download Chapter PDF 📄](chapter_pdfs))
 
 9.1 Introduction<br>
 [9.2 Histogram Features](https://colab.research.google.com/github/neonwatty/machine-learning-refined/blob/main/notes/9_Feature_engineer_select/9_2_Histogram.ipynb) [![9.2](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neonwatty/machine-learning-refined/blob/main/notes/9_Feature_engineer_select/9_2_Histogram.ipynb) \
@@ -184,7 +184,7 @@ While these allow for interesting and unique interactivity, the final draft sign
 9.8 Conclusion<br>
 9.9 Exercises<br>
 
-### Chapter 10. Principles of Nonlinear Feature Engineering ([Download Chapter PDF 📄](https://github.com/neonwatty/machine-learning-refined/tree/main/chapter_pdfs/2nd_ed))
+### Chapter 10. Principles of Nonlinear Feature Engineering ([Download Chapter PDF 📄](chapter_pdfs))
 
 [10.1 Introduction](https://colab.research.google.com/github/neonwatty/machine-learning-refined/blob/main/notes/10_Nonlinear_intro/10_1_Intro.ipynb) [![10.1](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neonwatty/machine-learning-refined/blob/main/notes/10_Nonlinear_intro/10_1_Intro.ipynb) \ \
 [10.2 Nonlinear Regression](https://colab.research.google.com/github/neonwatty/machine-learning-refined/blob/main/notes/10_Nonlinear_intro/10_2_Regression.ipynb) [![10.2](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neonwatty/machine-learning-refined/blob/main/notes/10_Nonlinear_intro/10_2_Regression.ipynb) \
@@ -195,7 +195,7 @@ While these allow for interesting and unique interactivity, the final draft sign
 10.7 Conclusion<br>
 10.8 Exercises<br>
 
-### Chapter 11. Principles of Feature Learning ([Download Chapter PDF 📄](https://github.com/neonwatty/machine-learning-refined/tree/main/chapter_pdfs/2nd_ed))
+### Chapter 11. Principles of Feature Learning ([Download Chapter PDF 📄](chapter_pdfs))
 
 [11.1 Introduction](https://colab.research.google.com/github/neonwatty/machine-learning-refined/blob/main/notes/11_Feature_learning/11_1_Intro.ipynb) [![11.1](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neonwatty/machine-learning-refined/blob/main/notes/11_Feature_learning/11_1_Intro.ipynb) \
 [11.2 Universal Approximators](https://colab.research.google.com/github/neonwatty/machine-learning-refined/blob/main/notes/11_Feature_learning/11_2_Universal.ipynb) [![11.2](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neonwatty/machine-learning-refined/blob/main/notes/11_Feature_learning/11_2_Universal.ipynb) \
@@ -211,7 +211,7 @@ While these allow for interesting and unique interactivity, the final draft sign
 11.12 Conclusion<br>
 11.13 Exercises<br>
 
-### Chapter 12. Kernel Methods ([Download Chapter PDF 📄](https://github.com/neonwatty/machine-learning-refined/tree/main/chapter_pdfs/2nd_ed))
+### Chapter 12. Kernel Methods ([Download Chapter PDF 📄](chapter_pdfs))
 
 12.1 Introduction<br>
 12.2 Fixed-Shape Universal Approximators<br>
@@ -222,7 +222,7 @@ While these allow for interesting and unique interactivity, the final draft sign
 12.7 Conclusion<br>
 12.8 Exercises<br>
 
-### Chapter 13. Fully Connected Neural Networks ([Download Chapter PDF 📄](https://github.com/neonwatty/machine-learning-refined/tree/main/chapter_pdfs/2nd_ed))
+### Chapter 13. Fully Connected Neural Networks ([Download Chapter PDF 📄](chapter_pdfs))
 
 13.1 Introduction<br>
 [13.2 Fully Connected Neural Networks](https://colab.research.google.com/github/neonwatty/machine-learning-refined/blob/main/notes/13_Multilayer_perceptrons/13_2_Multi_layer_perceptrons.ipynb) [![13.2](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neonwatty/machine-learning-refined/blob/main/notes/13_Multilayer_perceptrons/13_2_Multi_layer_perceptrons.ipynb) \
@@ -234,7 +234,7 @@ While these allow for interesting and unique interactivity, the final draft sign
 13.8 Conclusion<br>
 13.9 Exercises<br>
 
-### Chapter 14. Tree-Based Learners ([Download Chapter PDF 📄](https://github.com/neonwatty/machine-learning-refined/tree/main/chapter_pdfs/2nd_ed))
+### Chapter 14. Tree-Based Learners ([Download Chapter PDF 📄](chapter_pdfs))
 
 14.1 Introduction<br>
 14.2 From Stumps to Deep Trees<br>
@@ -246,7 +246,7 @@ While these allow for interesting and unique interactivity, the final draft sign
 14.8 Conclusion<br>
 14.9 Exercises<br>
 
-### Appendix A. Advanced First- and Second-Order Optimization Methods ([Download Chapter PDF 📄](https://github.com/neonwatty/machine-learning-refined/tree/main/chapter_pdfs/2nd_ed))
+### Appendix A. Advanced First- and Second-Order Optimization Methods ([Download Chapter PDF 📄](chapter_pdfs))
 
 A.1 Introduction<br>
 [A.2 Momentum-Accelerated Gradient Descent](https://colab.research.google.com/github/neonwatty/machine-learning-refined/blob/main/notes/3_First_order_methods/A_2_Momentum.ipynb) [![A.2](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neonwatty/machine-learning-refined/blob/main/notes/3_First_order_methods/A_2_Momentum.ipynb) \
@@ -258,7 +258,7 @@ A.1 Introduction<br>
 [A.8 Newton’s Method, Regularization, and Nonconvex Functions](https://colab.research.google.com/github/neonwatty/machine-learning-refined/blob/main/notes/4_Second_order_methods/A_8_Nonconvex.ipynb) [![A.8](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neonwatty/machine-learning-refined/blob/main/notes/4_Second_order_methods/A_8_Nonconvex.ipynb) \
 [A.9 Hessian-Free Methods](https://colab.research.google.com/github/neonwatty/machine-learning-refined/blob/main/notes/4_Second_order_methods/A_9_Quasi.ipynb) [![A.9](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neonwatty/machine-learning-refined/blob/main/notes/4_Second_order_methods/A_9_Quasi.ipynb)
 
-### Appendix B. Derivatives and Automatic Differentiation ([Download Chapter PDF 📄](https://github.com/neonwatty/machine-learning-refined/tree/main/chapter_pdfs/2nd_ed))
+### Appendix B. Derivatives and Automatic Differentiation ([Download Chapter PDF 📄](chapter_pdfs))
 
 B.1 Introduction<br>
 B.2 The Derivative<br>
@@ -271,7 +271,7 @@ B.8 Higher-Order Derivatives<br>
 B.9 Taylor Series<br>
 [B.10 Using the autograd Library](https://colab.research.google.com/github/neonwatty/machine-learning-refined/blob/main/notes/3_First_order_methods/B_10_Automatic.ipynb) [![B.10](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neonwatty/machine-learning-refined/blob/main/notes/3_First_order_methods/B_10_Automatic.ipynb)
 
-### Appendix C. Linear Algebra ([Download Chapter PDF 📄](https://github.com/neonwatty/machine-learning-refined/tree/main/chapter_pdfs/2nd_ed))
+### Appendix C. Linear Algebra ([Download Chapter PDF 📄](chapter_pdfs))
 
 C.1 Introduction<br>
 [C.2 Vectors and Vector Operations](https://colab.research.google.com/github/neonwatty/machine-learning-refined/blob/main/notes/16_Linear_algebra/16_2_Vectors.ipynb) [![16.2](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neonwatty/machine-learning-refined/blob/main/notes/16_Linear_algebra/16_2_Vectors.ipynb) \
@@ -385,6 +385,31 @@ If your shell is already running as root, add `--allow-root` to that command.
 
 Open the local URL printed by Jupyter in your browser. The URL includes
 the login token.
+
+### Contributor checks
+
+GitHub Actions checks notebook formats, repository and Colab paths in README
+files, and the Docker Compose configuration. It also runs a small calculation
+and plot in a fresh Jupyter kernel.
+
+Run the same checks from the repository root with Python 3.12 and Docker Compose.
+
+```bash
+python3.12 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements-ci.in -c constraints-ci.txt
+python -m pip check
+python -m ruff check scripts/check_repo.py
+docker compose config --quiet
+python scripts/check_repo.py
+```
+
+The CI constraints target Linux with Python 3.12. After changing the
+dependency lists, regenerate them with uv.
+
+```bash
+uv pip compile requirements-ci.in --python-version 3.12 --python-platform linux --no-annotate --output-file constraints-ci.txt
+```
 
 ## Reviews and Endorsements
 
