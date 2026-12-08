@@ -39,6 +39,27 @@ jobs:
         run: python scripts/check_repo.py
       - name: Run the Chapter 13 activation functions lesson
         run: python scripts/check_chapter_13.py
+      - name: Check out the shared assets for the numerical lessons
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: neonwatty/machine-learning-refined-notes-assets
+          ref: main
+          path: .ci-notes-assets
+          persist-credentials: false
+          sparse-checkout: |
+            notes/3_First_order_methods/chapter_3_library
+            notes/5_Linear_regression/chapter_5_datasets
+            notes/5_Linear_regression/chapter_5_library
+            notes/6_Linear_twoclass_classification/chapter_6_datasets
+            notes/6_Linear_twoclass_classification/chapter_6_images
+            notes/6_Linear_twoclass_classification/chapter_6_library
+            notes/7_Linear_multiclass_classification/chapter_7_datasets
+            notes/7_Linear_multiclass_classification/chapter_7_images
+            notes/7_Linear_multiclass_classification/chapter_7_library
+      - name: Run the Chapter 3, 5, 6, and 7 numerical lessons
+        run: |
+          git -C .ci-notes-assets log -1 --format='Notebook assets commit %H'
+          python scripts/check_numerical_notebooks.py .ci-notes-assets
       - name: Report undefined names in changed notebooks
         if: github.event_name == 'pull_request'
         continue-on-error: true

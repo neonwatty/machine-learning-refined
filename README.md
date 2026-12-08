@@ -390,8 +390,9 @@ the login token.
 ### Contributor checks
 
 GitHub Actions checks notebook formats, repository and Colab paths in README
-files, and the Docker Compose configuration. It also tests a fresh Jupyter
-kernel and runs the Chapter 13 activation functions lesson.
+files, and the Docker Compose configuration. It also uses fresh Jupyter
+kernels to run the Chapter 13 activation functions lesson and the numerical
+lessons covered by [issue #62](https://github.com/neonwatty/machine-learning-refined/issues/62).
 
 Run the same checks from the repository root with Python 3.12 and Docker Compose.
 
@@ -400,10 +401,12 @@ python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements-ci.in -c constraints-ci.txt
 python -m pip check
-python -m ruff check scripts/check_repo.py
+python -m ruff check scripts
 docker compose config --quiet
 python scripts/check_repo.py
 python scripts/check_chapter_13.py
+git clone --depth 1 --branch main https://github.com/neonwatty/machine-learning-refined-notes-assets.git ../machine-learning-refined-notes-assets
+python scripts/check_numerical_notebooks.py ../machine-learning-refined-notes-assets
 ```
 
 The CI constraints target Linux with Python 3.12. After changing the
